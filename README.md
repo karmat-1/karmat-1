@@ -29,20 +29,6 @@
 
 ---
 
-## Worked With
-
-<div align="center">
-
-<a href="https://karmat-hq.com/" target="_blank"><img src="https://img.shields.io/badge/Karmat%20Engineering%20Limited-Founder%20%26%20AI%20Product%20Engineer-38BDF8?style=for-the-badge&labelColor=0D1117" alt="Karmat Engineering Limited: Founder & AI Product Engineer" /></a>
-<a href="https://openprodkt.com/" target="_blank"><img src="https://img.shields.io/badge/OpenProdkt-Software%20Engineer-38BDF8?style=for-the-badge&labelColor=0D1117" alt="OpenProdkt: Software Engineer" /></a>
-<a href="https://techlava.ng/" target="_blank"><img src="https://img.shields.io/badge/TechLava%20Software-Frontend%20Engineer-38BDF8?style=for-the-badge&labelColor=0D1117" alt="TechLava Software: Frontend Engineer" /></a>
-<a href="https://galaxybackbone.com.ng/" target="_blank"><img src="https://img.shields.io/badge/Galaxy%20Backbone-Data%20Center%20Intern-38BDF8?style=for-the-badge&labelColor=0D1117" alt="Galaxy Backbone: Data Center Intern" /></a>
-<a href="https://www.techyjaunt.com/" target="_blank"><img src="https://img.shields.io/badge/TechyJaunt-Backend%20Developer-38BDF8?style=for-the-badge&labelColor=0D1117" alt="TechyJaunt: Backend Developer" /></a>
-
-</div>
-
----
-
 ## Tech Stack
 
 <div align="center">
