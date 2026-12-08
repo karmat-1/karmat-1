@@ -1,121 +1,95 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Abdulkareem%20Abdulmateen&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Product%20Engineer%20%7C%20AI%20Engineer%20%7C%20B.Eng%20Computer%20Engineering&descAlignY=55&descSize=15&animation=fadeIn" alt="header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:123C59,100:0EA5E9&height=180&section=header&text=Abdulkareem%20Abdulmateen&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Product%20Engineer%20%7C%20Computer%20Engineering&descSize=14&descAlignY=58" width="100%" alt="Abdulkareem Abdulmateen — AI Product Engineer" />
 
-<a href="https://my-portfolio-pi-dusky-bjowz302k4.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Designing+scalable+SaaS+applications;Building+AI+that+ships+to+production;NLP+%7C+Computer+Vision+%7C+Systems+Design" alt="what I do" />
-</a>
+  <p><strong>Building intelligent systems and turning AI research into practical software.</strong></p>
 
-<br /><br />
+  <a href="https://my-portfolio-pi-dusky-bjowz302k4.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/karmat-1?tab=repositories">Projects</a> ·
+  <a href="https://www.linkedin.com/in/abdulkareem-abdulmateen-551534235">LinkedIn</a> ·
+  <a href="mailto:karmateen.2003@gmail.com">Email</a>
 
-<img src="https://komarev.com/ghpvc/?username=karmat-1&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/karmat-1?tab=followers"><img src="https://img.shields.io/github/followers/karmat-1?label=Followers&style=for-the-badge&color=38BDF8&labelColor=0D1117" alt="Followers" /></a>
-<a href="https://github.com/karmat-1?tab=repositories"><img src="https://img.shields.io/badge/Focus-AI%20%26%20SaaS-38BDF8?style=for-the-badge&labelColor=0D1117" alt="Focus" /></a>
+  <br /><br />
+
+  <img src="https://komarev.com/ghpvc/?username=karmat-1&style=flat-square&color=0EA5E9&label=Profile+Views" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+## About Me
 
-**AI Product Engineer** who builds software end to end, from training models to shipping them inside **scalable SaaS products**. I've worked across the stack in frontend, backend, AI/ML roles, and I now lead AI Product & Engineering @ Karmat Engineering.
+I'm an **AI Product Engineer** and Computer Engineering graduate interested in building intelligent systems and scalable software products.
 
-- **AI / ML:** building and deploying NLP and computer vision systems that run in production
-- **Software Engineering:** high-performance, scalable SaaS platforms, from UI to APIs
-- **Systems:** architecture design and performance optimization
-- **Education:** B.Eng in Computer Engineering
+My work spans AI/ML development, full-stack engineering, software architecture, and deploying AI capabilities into practical applications. I currently lead AI and product engineering at [Karmat Engineering](https://karmat-hq.com/).
 
-> **Building @ [Karmat Engineering](https://karmat-hq.com/):** as founding engineer, I lead AI model development and AI product engineering. *New models and products are on the way, so stay tuned.*
+## Research Interests
 
----
+My research interests lie at the intersection of artificial intelligence, efficient computing, and intelligent systems.
+
+- Artificial Intelligence (AI) and Machine Learning (ML)
+- Artificial Neural Networks (ANNs) and Deep Learning
+- Software Engineering, Data Structures, and Algorithms
+- Hardware-Accelerated AI and High-Performance Computing (HPC)
+- Concurrent and Parallel Programming, CUDA, and GPU Computing
+- Transfer Learning for Low-Resource Clinical Settings
+- Multimodal Deep Learning
+- Robotics and Automation
+
+## Graduate Research Opportunities
+
+I am open to **Master's and PhD opportunities** in Artificial Intelligence, Machine Learning, Computer Vision, High-Performance Computing, and related research areas.
+
+I am particularly interested in research groups working on efficient AI systems, hardware-accelerated deep learning, GPU programming, multimodal learning, transfer learning for low-resource clinical settings, and robotics.
+
+I welcome opportunities to contribute to impactful research, collaborate with supervisors and research teams, and develop innovative solutions to real-world problems.
+
+**Open to:** Master's positions · PhD opportunities · Research Assistantships · Graduate Research Collaborations
+
+If my interests align with your research group, I would be glad to connect and discuss potential opportunities.
+
+**Contact:** [Email](mailto:karmateen.2003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdulkareem-abdulmateen-551534235)
 
 ## Tech Stack
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="180"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,ts,js,php,cpp,matlab&theme=dark" alt="Python, TypeScript, JavaScript, PHP, C++, MATLAB" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>AI / ML</b></td>
-    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind,html,css,bootstrap&theme=dark" alt="Next.js, React, Vue, Tailwind CSS, HTML, CSS, Bootstrap" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend & APIs</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,graphql&theme=dark" alt="Node.js, Express, FastAPI, Django, Flask, GraphQL" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,firebase&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firebase" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,gcp,azure,vercel,cloudflare,docker,linux&theme=dark" alt="AWS, Google Cloud, Azure, Vercel, Cloudflare, Docker, Linux" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Tools & Design</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,wordpress&theme=dark" alt="Git, GitHub, Postman, Figma, WordPress" /></td>
-  </tr>
-</table>
+  <p><strong>Languages</strong></p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,php,matlab&theme=dark" alt="Python, C++, TypeScript, JavaScript, PHP and MATLAB" />
+
+  <p><strong>AI / Machine Learning</strong></p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="PyTorch, TensorFlow, OpenCV and scikit-learn" />
+
+  <p><strong>Software Engineering</strong></p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,fastapi&theme=dark" alt="React, Next.js, Vue, Node.js, Express and FastAPI" />
+
+  <p><strong>Databases, Cloud & Tools</strong></p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,aws,azure,docker,linux,git,github&theme=dark" alt="PostgreSQL, MongoDB, MySQL, AWS, Azure, Docker, Linux, Git and GitHub" />
+
+</div>
+
+## GitHub Statistics
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=karmat-1&show_icons=true&hide_border=true&theme=transparent&title_color=0EA5E9&icon_color=0EA5E9" height="165" alt="GitHub statistics" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karmat-1&layout=compact&hide_border=true&theme=transparent&title_color=0EA5E9" height="165" alt="Top programming languages" />
+
+  <br /><br />
+
+  <img src="https://streak-stats.demolab.com?user=karmat-1&hide_border=true&theme=transparent&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9" width="65%" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## GitHub Stats
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/karmat-1/karmat-1/output/stats.svg" alt="GitHub Stats" height="170" />
-<img src="https://raw.githubusercontent.com/karmat-1/karmat-1/output/top-langs.svg" alt="Top Languages" height="170" />
+  **AI Research · Product Engineering · High-Performance Computing**
 
-<br />
-
-<img src="https://streak-stats.demolab.com?user=karmat-1&hide_border=true&theme=tokyonight&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Streak" height="170" />
-
-<br /><br />
-
-<img src="https://raw.githubusercontent.com/karmat-1/karmat-1/output/activity-graph.svg" alt="Activity Graph" width="100%" />
-
-<br /><br />
-
-<img src="https://raw.githubusercontent.com/karmat-1/karmat-1/output/trophy.svg" alt="Trophies" />
-
-</div>
-
----
-
-## Contribution Graph
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karmat-1/karmat-1/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karmat-1/karmat-1/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/karmat-1/karmat-1/output/github-snake.svg" width="100%" />
-</picture>
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="https://my-portfolio-pi-dusky-bjowz302k4.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=firefox&logoColor=38BDF8" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/abdulkareem-abdulmateen-551534235" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-<a href="https://x.com/engr_karmat" target="_blank"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=ffffff" alt="X" /></a>
-<a href="mailto:karmateen.2003@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%" />
+  <a href="https://github.com/karmat-1">GitHub</a> ·
+  <a href="https://my-portfolio-pi-dusky-bjowz302k4.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/abdulkareem-abdulmateen-551534235">LinkedIn</a>
 
 </div>
