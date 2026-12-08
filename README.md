@@ -6,7 +6,7 @@
 
   <a href="https://my-portfolio-pi-dusky-bjowz302k4.vercel.app/">Portfolio</a> ·
   <a href="https://github.com/karmat-1?tab=repositories">Projects</a> ·
-  <a href="https://www.linkedin.com/in/abdulkareem-abdulmateen-551534235">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/abdulmateen-abdulkareem-551534235">LinkedIn</a> ·
   <a href="mailto:karmateen.2003@gmail.com">Email</a>
 
   <br /><br />
@@ -48,7 +48,7 @@ I welcome opportunities to contribute to impactful research, collaborate with su
 
 If my interests align with your research group, I would be glad to connect and discuss potential opportunities.
 
-**Contact:** [Email](mailto:karmateen.2003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdulkareem-abdulmateen-551534235)
+**Contact:** [Email](mailto:karmateen.2003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdulmateen-abdulkareem-551534235)
 
 ## Tech Stack
 
@@ -90,6 +90,6 @@ If my interests align with your research group, I would be glad to connect and d
 
   <a href="https://github.com/karmat-1">GitHub</a> ·
   <a href="https://my-portfolio-pi-dusky-bjowz302k4.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/abdulkareem-abdulmateen-551534235">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/abdulmateen-abdulkareem-551534235">LinkedIn</a>
 
 </div>
